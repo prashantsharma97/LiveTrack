@@ -2,9 +2,11 @@
   "name": "livetrack",
   "version": "1.0.0",
   "description": "Real-time location sharing • Distance finder • Friend management • Privacy controls",
-  "main": "index.js",
+  "main": "server/server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server/server.js",
+    "dev": "nodemon server/server.js"
   },
   "repository": {
     "type": "git",
